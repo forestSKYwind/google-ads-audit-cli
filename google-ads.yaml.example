@@ -1,0 +1,10 @@
+# Google Ads API Configuration
+# Copy this file to google-ads.yaml and fill in your credentials
+# See: https://developers.google.com/google-ads/api/docs/client-libs/python/configuration
+
+developer_token: "YOUR_DEVELOPER_TOKEN"
+client_id: "YOUR_CLIENT_ID"
+client_secret: "YOUR_CLIENT_SECRET"
+refresh_token: "YOUR_REFRESH_TOKEN"
+login_customer_id: "123-456-7890"  # Optional: Manager account ID
+

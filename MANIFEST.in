@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include google-ads.yaml.example
+recursive-include ga_audit/templates *.md
+
